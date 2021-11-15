@@ -22,8 +22,10 @@ Make a dashboard which displays currency exchange rates
 - front end (html, css)
 
 ### Stefan
-- 
+- Bittrex API integration
+- Hive blockchain API integration
+- front end / vue.js support
 
 ### Evtim
-- 
+- agile coach
 
