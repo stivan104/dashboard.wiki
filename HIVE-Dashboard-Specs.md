@@ -10,7 +10,7 @@ Make a dashboard which displays currency exchange rates
 - option to add/remove simple moving average line (SMA)
 
 ## Back end
-- 
+- If at all, would be serverless
 
 # Team Roles
 ### Anani 
