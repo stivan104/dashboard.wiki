@@ -1,0 +1,1 @@
+- No one merges their own PRs
