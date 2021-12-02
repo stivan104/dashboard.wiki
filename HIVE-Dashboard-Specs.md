@@ -10,6 +10,7 @@ Make a dashboard which displays currency exchange rates
 ## Front end
 - toggle between different displays of data: line chart and candlestick chart
 - option to add/remove simple moving average line (SMA)
+- light/dark mode
 
 
 ## Back end
