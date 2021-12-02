@@ -1,0 +1,32 @@
+# Objective
+Make a dashboard which displays currency exchange rates
+
+# Features
+- display the following rate pairs: HIVE-USD, SWAP.HIVE-Starbits, SWAP.HIVE-Sim
+- for each display trade history data (line/candlestick) and depth all at a glance
+- up for discussion: display most profitable reward pools from BeeSwap
+
+## Front end
+- toggle between different displays of data: line chart and candlestick chart
+- option to add/remove simple moving average line (SMA)
+
+## Back end
+- If at all, would be serverless
+
+# Team Roles
+### Anani 
+- product owner
+- front end (vue.js)
+
+### Maya
+- UX/UI design
+- front end (html, css)
+
+### Stefan
+- Bittrex API integration
+- Hive blockchain API integration
+- front end / vue.js support
+
+### Evtim
+- agile coach
+
