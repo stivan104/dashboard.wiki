@@ -2,12 +2,12 @@
 Make a dashboard which displays currency exchange rates
 
 # Features
-MVP:
+###MVP:
 - display the following rate pairs: HIVE-USD, SWAP.HIVE-Starbits, SWAP.HIVE-Sim
 - for each display trade history data (line/candlestick) and depth all at a glance
 - time interval toggle for one/all graphs
 
-Later:
+###Later:
 - current balance (requires login)
 - display BeeSwap rewards pool positions
 
